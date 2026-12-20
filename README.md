@@ -137,6 +137,8 @@ Lightweight command-line tools for AI-assisted commits, shell translation, and w
 
 ## Web-Based Tools
 
+- [Seb AI](https://sebaioffical.lovable.app/) — Web-based AI assistant for coding help, text and image generation, and web search.
+
 ### App Builders
 
 Platforms that scaffold and deploy full-stack applications from natural language prompts:
